@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+<body style="background-color: #ccc;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 offset-4">
+                <div class="card text-center" id="card">
+                    <div class="card-body">
+                        <h1>Kepler</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, quibusdam.</p>
+                        <select name="select" id="select">
+                            <option disabled selected value="">selecciona un color</option>
+
+                            <option value="azul">azul</option>
+                            <option value="verde">verde</option>
+                            <option value="amarillo">amarillo</option>
+                            <option value="rosa">rosa</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    const select = document.getElementById('select');
+    const card = document.getElementById('card')
+    
+    
+    select.addEventListener('change',function(){
+        if (select.value == "azul"){
+            card.style.background = "blue"
+            card.style.color = "white"
+            select.style.background = "skyblue"
+        } else if (select.value == "verde"){
+            card.style.background = "green"
+            card.style.color = "white"
+            select.style.background = "lime"
+        } else if (select.value == "amarillo"){
+            card.style.background = "yellow"
+            card.style.color = "black"
+            select.style.background = "orange"
+        } else if (select.value == "rosa"){
+            card.style.background = "pink"
+            card.style.color = "white"
+            select.style.background = "fuchsia"
+        }
+            
+    })
+
+
+</script>
+</html>

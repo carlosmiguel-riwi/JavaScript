@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+<body style="background-color: #ccc;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 offset-4">
+                <div class="card">
+                    <div class="card-body d-flex flex-column bg-black">
+                        <button class="btn btn-danger mt-3" id="rojo">Rojo</button>
+
+                        <button class="btn btn-warning mt-3" id="amarillo">Amarillo</button>
+
+                        <button class="btn btn-success mt-3" id="verde">Verde</button>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-3">
+            <div class="col-md-4 offset-4">
+                <div class="card">
+                    <div class="card-body d-flex flex-column bg-black align-items-center">
+                           <div id="circuloRed" class="rounded-circle border border-black" style="width: 100px; height: 100px;">
+                           </div> 
+
+                           <p id="p1" class="mt-3 text-danger"></p>
+                    </div>
+
+                    <div class="card-body d-flex flex-column bg-black align-items-center">
+                           <div id="circuloYel" class="rounded-circle border border-black" style="width: 100px; height: 100px;">
+                           </div> 
+
+                           <p id="p2" class="mt-3 text-warning"></p>
+                    </div>
+
+                    <div class="card-body d-flex flex-column bg-black align-items-center">
+                           <div id="circuloGre" class="rounded-circle border border-black" style="width: 100px; height: 100px;">
+                           </div> 
+
+                           <p id="p3" class="mt-3 text-success"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    const rojo = document.getElementById('rojo');
+    const amarillo = document.getElementById('amarillo');
+    const verde = document.getElementById('verde');
+    
+    const circuloRed = document.getElementById('circuloRed');
+    const circuloYel = document.getElementById('circuloYel');
+    const circuloGre = document.getElementById('circuloGre');
+    
+    const p1 = document.getElementById('p1');
+    const p2 = document.getElementById('p2');
+    const p3 = document.getElementById('p3');
+    
+    rojo.addEventListener('click',function(){
+
+            circuloRed.style.background = "red";
+            circuloYel.style.background = "black";
+            circuloGre.style.background = "black";
+            
+            p1.innerText  =  `Detente`;
+            p2.innerText  =  "";
+            p3.innerText  =  "";
+    })
+
+    amarillo.addEventListener('click',function(){
+
+
+            circuloYel.style.background = "yellow";
+            circuloRed.style.background = "black";
+            circuloGre.style.background = "black";
+
+            p2.innerText  =  `Precaucion`;
+            p1.innerText  =  "";
+            p3.innerText  =  "";
+
+    })
+
+    verde.addEventListener('click',function(){
+
+
+            circuloGre.style.background = "green";
+            circuloYel.style.background = "black";
+            circuloRed.style.background = "black";
+
+
+            p3.innerText  =  `Puedes avanzar`;
+            p2.innerText  =  "";
+            p1.innerText  =  "";
+
+    })
+
+
+</script>
+</html>
